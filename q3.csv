@@ -1,0 +1,2 @@
+patient_id,name,age,gender,address,phone_number,insurance_id,admission_date,discharge_date,doctor_id,room_id,pat_condition
+1,"John Doe",45,Male,"123 Elm St",555-1234,1,2024-10-01,2024-10-10,101,1,Stable

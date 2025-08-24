@@ -1,0 +1,21 @@
+patient_id,name,age,gender,address,phone_number,insurance_id,admission_date,discharge_date,doctor_id,room_id,pat_condition
+1,John Doe,45,Male,123 Elm St,555-1234,1,01-10-24,10-10-24,101,1,Recovering from pneumonia
+2,Jane Smith,36,Female,456 Oak St,555-5678,2,28-09-24,07-10-24,102,2,Post-operative recovery
+3,Michael Brown,60,Male,789 Pine St,555-9101,3,25-09-24,05-10-24,103,3,Kidney failure treatment
+4,Emily Davis,50,Female,321 Birch St,555-1212,4,02-10-24,12-10-24,104,4,Chemotherapy for cancer
+5,David Wilson,29,Male,654 Cedar St,555-1313,5,30-09-24,09-10-24,105,5,Fractured leg
+6,Laura Garcia,40,Female,987 Maple St,555-1414,6,03-10-24,11-10-24,106,6,Diabetes management
+7,Robert Martinez,55,Male,258 Spruce St,555-1515,7,27-09-24,06-10-24,107,7,Heart bypass surgery recovery
+8,Sophia Lee,33,Female,147 Walnut St,555-1616,8,05-10-24,13-10-24,108,8,Postpartum care
+9,Daniel White,48,Male,369 Chestnut St,555-1717,9,29-09-24,08-10-24,109,9,Liver cirrhosis treatment
+10,Olivia Harris,42,Female,741 Redwood St,555-1818,10,01-10-24,10-10-24,110,10,Asthma exacerbation
+11,Liam Thompson,62,Male,963 Magnolia St,555-1919,11,26-09-24,07-10-24,111,11,Stroke recovery
+12,Ava Rodriguez,27,Female,852 Palm St,555-2020,12,04-10-24,13-10-24,112,12,Appendectomy recovery
+13,Ethan Clark,38,Male,963 Willow St,555-2121,13,28-09-24,08-10-24,113,13,Severe allergic reaction
+14,Isabella Lewis,34,Female,753 Hickory St,555-2222,14,30-09-24,09-10-24,114,14,Migraine management
+15,James Walker,59,Male,159 Poplar St,555-2323,15,02-10-24,12-10-24,115,15,Chronic obstructive pulmonary disease (COPD)
+16,Mia Young,44,Female,951 Sycamore St,555-2424,16,25-09-24,06-10-24,116,16,Hypertension management
+17,Noah King,52,Male,951 Laurel St,555-2525,17,27-09-24,08-10-24,117,17,Gallbladder removal
+18,Emma Scott,39,Female,159 Olive St,555-2626,18,03-10-24,11-10-24,118,18,Hip replacement surgery recovery
+19,Alexander Perez,61,Male,456 Elmwood St,555-2727,19,06-10-24,15-10-24,119,19,Chronic kidney disease
+20,Amelia Baker,30,Female,123 Maplewood St,555-2828,20,26-09-24,05-10-24,120,20,Anemia treatment

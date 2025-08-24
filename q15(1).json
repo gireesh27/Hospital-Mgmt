@@ -1,0 +1,46 @@
+[
+	{
+		"doctor_name" : "Dr. John Carter",
+		     "total_appointments" : 1
+	},
+	{
+		"doctor_name" : Dr. Emma Roberts,
+		"total_appointments" : 1
+	},
+	{
+		"doctor_name" : Dr. Laura Carter,
+		"total_appointments" : 2
+	},
+	{
+		"doctor_name" : Dr. Mark Taylor,
+		"total_appointments" : 1
+	},
+	{
+		"doctor_name" : Dr. Nancy Lee,
+		"total_appointments" : 2
+	},
+	{
+		"doctor_name" : Dr. Daniel Adams,
+		"total_appointments" : 3
+	},
+	{
+		"doctor_name" : Dr. Paul Thomas,
+		"total_appointments" : 2
+	},
+	{
+		"doctor_name" : Dr. Emily Green,
+		"total_appointments" : 2
+	},
+	{
+		"doctor_name" : Dr. Michael Hill,
+		"total_appointments" : 1
+	},
+	{
+		"doctor_name" : Dr. Lisa Parker,
+		"total_appointments" : 3
+	},
+	{
+		"doctor_name" : Dr. Patricia Hall,
+		"total_appointments" : 2
+	}
+]
